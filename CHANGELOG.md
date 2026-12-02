@@ -1,6 +1,25 @@
 # Changelog
 
-All notable changes to **Antigravity Enhanced** are documented in this file.
+All notable changes to **Custom Antigravity Theme** (self-hosted open-source edition of **Antigravity Enhanced**) are documented in this file.
+
+## [1.2.1] - 2026-12-02
+
+### Added
+- **Self-Hosted Open-Source Distribution (`NguyenHao1312/Custom-Antigravity-Theme`)**:
+  - Migrated the full codebase to an independent public open-source repository under GPL-3.0, enabling direct self-hosted updates for all users.
+  - Added dedicated **Security, Privacy & Self-Hosted Updates** sections to [`README.md`](README.md) and [`docs/README.vi.md`](docs/README.vi.md) documenting zero hidden AI token usage, localhost-only Studio binding (`127.0.0.1:19420`), update controls, and local-only CDP transparency.
+  - Added full **Credits & Attribution** sections honoring both **HaydernCenterpoint** (original creator of `Antigravity-Enhanced`) and **NguyenHao1312** (maintainer of `Custom-Antigravity-Theme`) across all 6 documentation languages (`EN`, `VI`, `ZH`, `ES`, `FR`, `HI`).
+  - Established a `dev-test` staging branch workflow so new features and tests can be validated cleanly before merging into `main`.
+
+### Changed
+- **Repository & Metadata Alignment**:
+  - Updated repository URLs and slugs across [`src/updater/auto-updater.mjs`](src/updater/auto-updater.mjs), [`cli/install-plugin.mjs`](cli/install-plugin.mjs), [`install.ps1`](install.ps1), [`install.sh`](install.sh), [`INSTALL_AGENT.md`](INSTALL_AGENT.md), [`skills/atelier/SKILL.md`](skills/atelier/SKILL.md), [`package.json`](package.json), and [`plugin.json`](plugin.json) to point exclusively to `NguyenHao1312/Custom-Antigravity-Theme`.
+  - Synchronized `package.json` and `plugin.json` versions to `1.2.1` and aligned `package.json` license metadata to `GPL-3.0`.
+
+### Verified
+- Updated [`test/installer.test.mjs`](test/installer.test.mjs) and [`test/auto-updater.test.mjs`](test/auto-updater.test.mjs) for `NguyenHao1312/Custom-Antigravity-Theme` (17/17 tests passing), verified LF-only line endings on shell scripts, and validated PowerShell 5.1 AST compatibility on `install.ps1` and `uninstall.ps1`.
+
+---
 
 ## [1.2.0] - 2026-11-28
 
